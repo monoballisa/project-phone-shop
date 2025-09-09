@@ -1,0 +1,122 @@
+@import "../../assets/scss/global";
+
+.admin-header {
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 15px 30px;
+  background: $color-white;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.05);
+  font-family: $font-primary;
+  transition: all 0.3s ease;
+
+  .logo {
+    font-size: 26px;
+    font-weight: 700;
+    color: $color-blue;
+  }
+
+  .header-actions {
+    display: flex;
+    align-items: center;
+    gap: 25px;
+
+    .search {
+      display: flex;
+      align-items: center;
+      background: $color-gray-light;
+      padding: 8px 14px;
+      border-radius: 12px;
+      transition: all 0.3s ease;
+
+      &:hover {
+        background: lighten($color-gray-light, 3%);
+      }
+
+      .icon-search {
+        font-size: 16px;
+        color: $color-gray-text;
+        margin-right: 8px;
+      }
+
+      input {
+        border: none;
+        outline: none;
+        background: transparent;
+        width: 200px;
+        font-family: $font-secondary;
+        &::placeholder {
+          color: $color-gray-text;
+        }
+      }
+    }
+
+    .icons {
+      display: flex;
+      align-items: center;
+      gap: 18px;
+
+      .notification {
+        position: relative;
+        .icon-bell {
+          font-size: 20px;
+          color: $color-dark-gray;
+          cursor: pointer;
+          transition: all 0.3s ease;
+          &:hover {
+            color: $color-blue;
+          }
+        }
+
+        .badge {
+          position: absolute;
+          top: -5px;
+          right: -5px;
+          background: $color-orange;
+          color: $color-white;
+          font-size: 10px;
+          width: 16px;
+          height: 16px;
+          border-radius: 50%;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+        }
+      }
+
+      .user {
+        display: flex;
+        align-items: center;
+        gap: 10px;
+
+        .user-initials {
+          width: 36px;
+          height: 36px;
+          display: flex;
+          justify-content: center;
+          align-items: center;
+          border-radius: 50%;
+          background: $color-gray-light;
+          color: $color-dark-gray;
+          font-weight: 700;
+        }
+
+        .logout {
+          padding: 8px 14px;
+          border: none;
+          border-radius: 10px;
+          background: $color-blue;
+          color: $color-white;
+          font-weight: 600;
+          cursor: pointer;
+          &:hover {
+            background: darken($color-blue, 10%);
+          }
+        }
+      }
+    }
+  }
+}
